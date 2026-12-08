@@ -32,9 +32,10 @@
   `F:\awg\BU\pre-xraymg-20261208-1432\xray-official.26.11.9` (md5 verified). Restore with scp + atomic mv if ever needed.
 
 ## Remaining
-- [ ] Core version audit (xray-official, sing-box-lx, OpenVPN, Tor, dnscrypt-proxy, ...) -> table core|current|latest|action
-- [ ] IPv6 clarification audit (closed on input/LAN, keep IPv6 in slot/tunnel configs)
-- [ ] Register in BUGS/CHANGES/BACKUPS/STATE, rebuild `F:\awg\awgchainsetup.zip`
+- [x] Swap `/usr/bin/xray-official` (done, see above)
+- [ ] Core version audit (xray-official, sing-box-lx, OpenVPN, Tor, dnscrypt-proxy, ...) -> recorded in the AWG package STATE.md Addendum 27
+- [ ] IPv6 clarification audit -> recorded in the AWG package STATE.md Addendum 27
+- [x] Register in BUGS/CHANGES/BACKUPS/STATE (AWG package), rebuild `F:\awg\awgchainsetup.zip`
 
 ## Notes
 - The running xray process still uses the old in-memory binary; the merge build activates on the next engine restart.
